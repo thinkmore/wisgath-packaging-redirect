@@ -1,0 +1,23 @@
+# ============================================================
+#  wisgathpackaging.com  ->  www.wisgath.com   301 redirect
+#  For Apache / LiteSpeed (宝塔面板、cPanel、虚拟主机)
+#  上传到站点根目录，确保 AllowOverride 已开启。
+# ============================================================
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # --- 方案 A（推荐）：所有路径一律跳到主站首页 ---
+  # 老域名上的深层链接在主站并不存在，统一跳到首页最稳妥。
+  RewriteRule ^ https://www.wisgath.com/ [R=301,L]
+
+  # --- 方案 B：保留原路径（仅当你确定主站有同名页面时启用） ---
+  # 注释掉上面的方案 A，启用下面两行：
+  # RewriteCond %{HTTP_HOST} ^(www\.)?wisgathpackaging\.com$ [NC]
+  # RewriteRule ^(.*)$ https://www.wisgath.com/$1 [R=301,L]
+</IfModule>
+
+# 兜底：如果 mod_rewrite 不可用，至少让根目录能跳转
+<IfModule !mod_rewrite.c>
+  Redirect 301 / https://www.wisgath.com/
+</IfModule>

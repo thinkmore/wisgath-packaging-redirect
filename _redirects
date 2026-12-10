@@ -1,0 +1,5 @@
+# Netlify / Cloudflare Pages 规则
+# 放在站点发布目录根部即可生效（连同 index.html 一起上传）
+
+/            https://www.wisgath.com/            301!
+/*           https://www.wisgath.com/:splat       301!

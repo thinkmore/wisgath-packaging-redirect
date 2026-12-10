@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WISGATH | Redirecting…</title>
+
+<!-- This domain is a shortcut only. Never index it. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.wisgath.com/">
+
+<!-- Primary redirect: works in every browser, even with JavaScript disabled. -->
+<noscript><meta http-equiv="refresh" content="0; url=https://www.wisgath.com/"></noscript>
+<meta http-equiv="refresh" content="0; url=https://www.wisgath.com/">
+
+<link rel="icon" href="https://www.wisgath.com/images/favicon.svg" type="image/svg+xml">
+
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --navy:#1E3A8A; --sky:#0EA5E9; --orange:#F59E0B; --red:#DC2626;
+    --slate-900:#0F172A; --white:#fff;
+  }
+  html,body{height:100%}
+  body{
+    font-family:'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif;
+    background:#0F172A;
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    text-align:center;
+    padding:32px;
+    overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* Ambient background: deep navy gradient + concentric rings echoing the brand hero */
+  .bg{position:fixed;inset:0;z-index:0;
+    background:linear-gradient(135deg,#0F172A 0%,#1E3A8A 60%,#1E40AF 100%);}
+  .bg::before,.bg::after{
+    content:'';position:absolute;border-radius:50%;
+    border:1px solid rgba(255,255,255,.07);
+    pointer-events:none;
+  }
+  .bg::before{width:min(760px,120vw);height:min(760px,120vw);top:-30%;right:-18%}
+  .bg::after{width:min(620px,110vw);height:min(620px,110vw);bottom:-34%;left:-14%;
+    border-color:rgba(255,255,255,.05)}
+  .glow{position:fixed;z-index:0;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle,rgba(14,165,233,.16) 0%,rgba(14,165,233,0) 68%);
+    top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+
+  .wrap{position:relative;z-index:1;max-width:560px;width:100%}
+
+  .brand{
+    display:inline-block;
+    font-size:clamp(38px,9vw,58px);
+    font-weight:900;
+    letter-spacing:2px;
+    line-height:1;
+    color:#fff;
+  }
+  .brand .i{color:var(--red)}
+  .tagline{
+    margin-top:12px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.34em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.42);
+  }
+
+  .divider{
+    width:56px;height:2px;margin:30px auto 28px;
+    background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.5),rgba(255,255,255,0));
+  }
+
+  .spinner{
+    width:30px;height:30px;margin:0 auto 22px;
+    border:2px solid rgba(255,255,255,.14);
+    border-top-color:var(--sky);
+    border-radius:50%;
+    animation:spin .8s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  h1{
+    font-size:clamp(19px,4.4vw,23px);
+    font-weight:700;
+    line-height:1.45;
+    letter-spacing:.2px;
+  }
+  .sub{
+    margin-top:10px;
+    font-size:14px;
+    line-height:1.7;
+    color:rgba(255,255,255,.55);
+  }
+  .sub strong{color:rgba(255,255,255,.85);font-weight:600;white-space:nowrap}
+
+  .cta{
+    display:inline-flex;align-items:center;gap:10px;
+    margin-top:32px;
+    padding:15px 34px;
+    background:var(--orange);
+    color:#fff;
+    font-size:14px;
+    font-weight:700;
+    border-radius:6px;
+    text-decoration:none;
+    transition:background .2s,transform .2s;
+  }
+  .cta:hover{background:#D97706;transform:translateY(-1px)}
+  .cta svg{transition:transform .2s}
+  .cta:hover svg{transform:translateX(3px)}
+
+  .note{
+    margin-top:26px;
+    font-size:11.5px;
+    line-height:1.7;
+    color:rgba(255,255,255,.3);
+  }
+  .note a{color:rgba(255,255,255,.45);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18)}
+  .note a:hover{color:#fff}
+
+  /* Load-in */
+  .wrap{animation:rise .5s cubic-bezier(.22,.61,.36,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  @media (prefers-reduced-motion:reduce){
+    .spinner{animation:none;border-top-color:rgba(255,255,255,.14);border-right-color:var(--sky)}
+    .wrap{animation:none}
+    .cta,.cta:hover{transform:none}
+  }
+  @media (max-width:420px){
+    body{padding:24px}
+    .cta{padding:14px 26px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+
+<main class="wrap">
+  <div class="brand">W<span class="i">I</span>SGATH</div>
+  <div class="tagline">Glass Packaging Solutions</div>
+
+  <div class="divider"></div>
+
+  <div class="spinner" role="progressbar" aria-label="Redirecting"></div>
+
+  <h1>Taking you to our main site</h1>
+  <p class="sub">
+    You'll arrive at <strong>www.wisgath.com</strong> in a moment.
+  </p>
+
+  <a class="cta"
+     href="https://www.wisgath.com/"
+     rel="noopener">
+    Continue to www.wisgath.com
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+         stroke-linejoin="round" aria-hidden="true">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </svg>
+  </a>
+
+  <p class="note">
+    Not redirected? Use the button above.<br>
+    Looking for glass dropper bottles, candle jars or closures?<br>
+    Email <a href="mailto:sales@wisgath.com">sales@wisgath.com</a> · +86 10 8558 3118
+  </p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var TARGET = 'https://www.wisgath.com/';
+  var DELAY  = 350; // ms — long enough to avoid a white flash, short enough to feel instant
+
+  function go() {
+    // Keep campaign parameters (?utm_..., ?gclid=...) so ad traffic is not lost.
+    var qs = window.location.search || '';
+    var url = TARGET + qs;
+
+    // location.replace keeps this page out of the browser history,
+    // so "Back" returns to wherever the visitor came from.
+    window.location.replace(url);
+  }
+
+  // Fire before paint where possible, then as a guaranteed fallback.
+  window.setTimeout(go, DELAY);
+  window.addEventListener('load', function () { window.setTimeout(go, 60); });
+})();
+</script>
+
+</body>
+</html>
